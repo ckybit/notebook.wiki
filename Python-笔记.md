@@ -34,4 +34,54 @@ if __name__ == "__main__":
     store(data)
     data = load()
     print data["last"]
+```
+
+* dict
+    
+    * key:value pairs,{key1:value1,key2:value2,...}
+       ```
+       tel = {'jack':1,'cky':2} 
+       ```
+    * keys
+       对一个字典执行keys()将返回一个字典中所有关键字组成的无序列表（如想排序，使用sort）
+       ```
+       tel.keys()
+       ```
+    * in
+       检查字典中是否存在某个关键字
+       ```
+      'cky' in tel
+       ```
+    * del
+      ```
+      del tel['jack']
+      ```
+    * dict
+      ```
+      dict([('sape',4139),('guido',11)])
+      ```
+
+* zip
+    ```
+    x = [1,2,3]
+    y = [4,5,6]
+    z = [7,8,9]
+    xyz = zip(x,y,z)
+    print xyz
+    >>>[(1,4,7),(2,5,8),(3,6,9)]
+    ```
+    ```
+    x = [1,2,3]
+    y = [1,2,3,4]
+    xy = zip(x,y)
+    print xy
+    >>>[(1,1),(2,2),(3,3)]
+    ```
+    ```
+    x = [1,2,3]
+    x = zip(x)
+    print x
+    >>>[(1,),(2,),(3)]
+    ```
+   
 
