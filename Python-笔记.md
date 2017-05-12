@@ -83,5 +83,16 @@ if __name__ == "__main__":
     print x
     >>>[(1,),(2,),(3)]
     ```
-   
+* super (调用父类，代码复用)
+    ```
+    class A(object):
+        def __init__(self):
+            print "enter A"
+            print "leave A"
+    class B(A):
+    def __init__(self):
+        print "enter B"
+        super(B,self).__init__()
+        print "leave B"
+    
 
