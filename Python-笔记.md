@@ -94,5 +94,18 @@ if __name__ == "__main__":
             print "enter B"
             super(B,self).__init__()
             print "leave B"
+
+* assert 
+```
+assert 1 == 1
+assert len(['my boy',12]) < 10
+```
+添加参数 
+```
+assert expression [, arguments]
+assert len(lists) >= 5 , '列表元素个数小于5'
+assert a == b , 'a 不等于 b'
+```
+
     
 
