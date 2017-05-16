@@ -106,6 +106,18 @@ assert expression [, arguments]
 assert len(lists) >= 5 , '列表元素个数小于5'
 assert a == b , 'a 不等于 b'
 ```
+* 给字符串前面补零 
+```
+n = '123'
+s = n.zfill(5)
+assert s == '00123'
 
-    
+n = '-123'
+s = n.zfill(5)
+assert s == '-0123'
+
+n = 123
+s = "%05d" % n
+assert n == '00123'
+```
 
