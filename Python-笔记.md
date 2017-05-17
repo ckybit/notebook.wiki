@@ -121,3 +121,24 @@ s = "%05d" % n
 assert n == '00123'
 ```
 
+* 测试时间 
+```
+import time
+start = time.clock()
+end = time.clock()
+print "read: %f s" %s (end - start)
+read: 6.760052
+```
+* 查看变量类型
+```
+import types
+
+a = 0
+print type(a)
+if type(a) is type.IntType:
+    print "the type of a is int"
+if isinstance(a,int):
+    print "the type of a is int"
+```
+
+
