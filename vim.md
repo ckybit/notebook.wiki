@@ -157,9 +157,15 @@
 
   ```
   :[range]s/old/new
-  :%s/return/fanhui
-  :s/return/fanhui
-  :1,20s/return/fanhui
+
+  :%s/return/fanhui    //替换每一行的第一个return -> fanhui
+  :%s/return/fanhui/g  //替换所有行的所有return -> fanhui
+  :s/return/fanhui     //替换当前行的第一个return -> fanhui
+  :s/return/fanhui/g   //替换当前行的所有return -> fanhui
+  :1,20s/return/fanhui //替换1到20行的第一个return -> fanhui
+
+  也可以用 # 来作为分隔符，此时命令中间的/不会作为分隔符
+  :s#vivian/#sky/#   //替换当前行的第一个vivian/ -> sky/
   ```
 
 - 匹配
