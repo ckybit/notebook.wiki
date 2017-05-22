@@ -126,6 +126,7 @@
     cpulimit -l 50 ./a.out    //将a.out 控制在50％以内
     cpulimit -l 50 -p 1234
     ```
+* find 
 
     ​
 
