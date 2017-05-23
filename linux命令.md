@@ -127,7 +127,9 @@
     cpulimit -l 50 -p 1234
     ```
 * find 
-
-    ​
+* 解压 
+``` 
+tar zxvf xxx.tgz
+```
 
   ​
