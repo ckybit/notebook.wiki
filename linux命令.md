@@ -142,4 +142,7 @@ ls -l | grep "^d" | wc -l //只保留目录
 du -sh  //查看当前文件夹大小
 du -sh * | sort -n //统计当前文件夹大小，并按文件大小排序
 ```
-  ​
+* 查看cpu信息 
+```
+cat /proc/cpuinfo
+```
