@@ -48,5 +48,39 @@ delete [] some;
 ```
 //函数的地址是存储其机器语言代码的内存的开始地址。
 //获取函数的地址的方法：使用函数名即可（后面不跟参数）。
+//声明函数指针：
+double pam(int); //function prototype
+double (*pf)(int); //function point
+pf = pam;
+double y = (*pf)(5);
+double z = pf(5);
+
+const double* f1(const double ar[],int n);
+const double* f2(const double [],int);
+const double* f3(const double*,int);
+const double* (*pa[3])(const double*,int) = {f1,f2,f3};
+
+const double* px = pa[0](av,3);
+```
+
+* inline function 
+```
+//执行到函数调用指令时，程序将在函数调用后立即存储该指令的内存地址，并将函数参数复制到堆栈，然后跳到标记函数起点的内存单元，
+//执行函数指令代码，然后跳回到地址被保存的指令处。    这些操作时耗时的
+//内联函数，编译器将使用相应的函数代码替换函数调用，时间效率提升，但是占用更多内存。
+//在函数声明前加上关键字inline
+//内联函数不能递归
+inline double square(double x){
+    return x * x ;
+}
+```
+
+* 引用 
+```
+//引用是已定义的变量的别名
+//必须在声明引用时将其初始化，而不能像指针那样，先声明，再赋值。
+int rat;
+int & rodent = rat;
+//引用更接近const指针，必须在创建时进行初始化，一旦与某个变量关联起来，就将一直效忠于它。
 
 
