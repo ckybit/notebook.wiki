@@ -82,5 +82,49 @@ inline double square(double x){
 int rat;
 int & rodent = rat;
 //引用更接近const指针，必须在创建时进行初始化，一旦与某个变量关联起来，就将一直效忠于它。
+//当函数形参是引用的时候，实参不能是右值（譬如表达式，但const情况除外）
+//什么时候将创建临时变量？1:实参的类型正确，但不是左值 2:实参的类型不正确，但可以转化成正确的类型（这都是在const的前提下）
+//简而言之，如果接受引用参数的函数的意图是修改作为参数传递的变量，则创建临时变量将阻止这种意图的实现
+
+//将参数声明为常量数据的引用的理由:
+//1:使用const可以避免无意中修改数据
+//2:使用const使函数可以处理const和非const实参，否则只能接受非const数据
+//3:使用const引用使函数可以正确的生成并使用临时变量
+
+//应避免返回函数终止时不再存在的内存单元的引用。
+```
+
+* 函数模版 
+```
+template<typename T>
+void swap(T &a,T &b){
+    T tmp;
+    tmp = a;
+    a = b;
+    b = tmp;
+}
+//最终的代码不包含任何模版，而只包含了为程序生成的实际函数。
+//模版的局限性如下
+template<typename T>
+void f(T a,T b){
+    a = b;         //what if T is an array? error !
+}              
+//两种解决方案 1:为特定的类型重载运算符 2：为类型提供具体化的模版定义
+//1:对于给定的函数名，可以有非模版函数、模版函数、和显示具体化模版函数以及他们的重载版本。
+//2:显示具体化的原型和定义应以template<>打头，并通过名名称来指出类型。
+//3:编译器寻找优先级：非模版函数 > 具体化模版函数 > 模板函数
+void swap(job&,job&); //normal
+
+template<typename T>
+void swap(T&,T&); //template
+
+template<> void swap<job>(job&,job&); //explicit specialization 
+template<> void swap(job&,job&);// for simple
+
+//实例化和具体化 
+//代码中包涵函数模版本身不会生出函数定义。编译器使用模版为特定类型生成函数定义时，得到的是模版实例。
+//注意以下的区别
+tempalte<> void swap(int&,int&); explicit specialization
+template void swap(int&,int&); explicit instantiation
 
 
