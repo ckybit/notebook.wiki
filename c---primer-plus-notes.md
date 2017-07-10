@@ -12,6 +12,22 @@ cout << oct << 42 << endl; //8
 cout << hex << 42 << endl; //16
 ```
 
+* int与string 互相转换
+```
+void int2str(const int &int_temp,string &string_temp)
+{
+        stringstream stream;
+        stream<<int_temp;
+        string_temp=stream.str();   //此处也可以用 stream>>string_temp
+}
+
+void str2int(int &int_temp,const string &string_temp)
+{
+	stringstream stream(string_temp);
+	stream>>int_temp;
+}
+```
+
 * getling()、get()
 ```
 //cin 使用空白（空格、制表符、换行符）来确定字符串的结束位置。所以要输入带空格的一句话，不能直接使用cin
@@ -126,5 +142,4 @@ template<> void swap(job&,job&);// for simple
 //注意以下的区别
 tempalte<> void swap(int&,int&); explicit specialization
 template void swap(int&,int&); explicit instantiation
-
 
