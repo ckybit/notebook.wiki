@@ -14,6 +14,7 @@ cout << hex << 42 << endl; //16
 
 * int与string 互相转换
 ```
+#include <sstream>
 void int2str(const int &int_temp,string &string_temp)
 {
         stringstream stream;
