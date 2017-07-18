@@ -58,6 +58,17 @@ delete pi; // wrong,cause delete can only used for address which is allocate by 
 int* psome = new int [10];
 delete [] some;
 ```
+```
+class MyClass{
+public:
+    MyClass()=default;  //同时提供默认版本和带参数版本，类型是POD的
+    MyClass(int i):data(i) {}
+    MyClass(const MyClass&)=delete;  //限制默认函数的生成。以往的做法是将拷贝构造函数声明为private的并且不提供实现。一旦函数被deltete，那么重载该函数也是非法的。
+    MyClass(char c)=delete; // 删除char版本的构造函数，避免隐式类型转换。
+private:
+    int data;
+};
+delete 作为类的关键字 =delete
 
 * vector,array 的成员访问中，at在运行期间捕获非法索引
 
