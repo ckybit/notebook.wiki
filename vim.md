@@ -253,3 +253,15 @@ ctrl + v // 进入编辑visual 模式
 选中需要编辑的区域
 进行编辑操作//shift + v 为插入，dd等等
 ```
+
+* 屏幕分割
+```
+:sp
+:vsp
+前缀为ctrl + w
+:close //关闭窗口
+:only //关闭出当前窗口外的所有窗口
+:new //用分割形式新建文件
+:qall //退出所有
+:wall //保存所有
+vim -o one.txt two.txt three.txt //在终端下一次性打开三个文件并使用分割形式显示
