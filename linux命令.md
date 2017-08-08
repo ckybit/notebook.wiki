@@ -146,3 +146,14 @@ ls -l | grep "^d" | wc -l //只保留目录
 du -sh  //查看当前文件夹大小
 du -sh * | sort -n //统计当前文件夹大小，并按文件大小排序
 ```
+
+* ps 
+```
+ps -A  //显示所有进程，相当于-e
+ps -f  //全部列出 
+ps -o  //用户自定义格式
+ps -aux //显示所有包含其他使用者的行程
+ps U yolochen   //显示该用户下的所有进程
+ps -eo pid,stat,pri,uid --sort uid  //查看当前系统进程的uid,,,以uid号排序
+ps -ef | grep svn  //查找svn进程
+ps -ef | grep svn -c  //查找svn进程个数
