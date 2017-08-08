@@ -154,4 +154,15 @@ template<> void swap(job&,job&);// for simple
 //注意以下的区别
 tempalte<> void swap(int&,int&); explicit specialization
 template void swap(int&,int&); explicit instantiation
+```
+
+* 类访问控制
+private: 只能由该类中的函数、其友元函数访问。不能被其他任何访问，包括该类的对象。 
+protected: 可以被该类中的函数、子类的函数、其友元函数访问。 （但是在子类构造函数中使用：这种构造方法不能访问到）
+public:  
+private属性不能够被继承 
+使用private继承。父类的protected和public属性在子类中均变为private。 
+使用protected继承。父类的protected和public属性在子类中变为protected。
+使用public继承。父类的属性不改变。 
+
 
