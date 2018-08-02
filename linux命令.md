@@ -157,3 +157,19 @@ ps U yolochen   //显示该用户下的所有进程
 ps -eo pid,stat,pri,uid --sort uid  //查看当前系统进程的uid,,,以uid号排序
 ps -ef | grep svn  //查找svn进程
 ps -ef | grep svn -c  //查找svn进程个数
+
+* 解压当前目录下的所有压缩文件并重命名
+```
+find -name "*.zip" -exec unzip {} -d {}"w" \;
+```
+
+* Argument list too long
+```
+find -name "*.jpg" | xargs rm
+find ./ -name “*.txt” -exec rm {} 
+ls *.jpg | xargs rm
+
+* shell 循环
+```
+for f in /tmp/*; do echo "going to do: rm $f"; rm $f; done
+```
