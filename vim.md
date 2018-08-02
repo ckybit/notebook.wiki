@@ -15,54 +15,13 @@
   ```
   "Ay
   ```
-  将复制的文本追加到a寄存器中
-
-  ​
+  将复制的文本追加到a寄存器
 
   ```
   :register name
   ```
 
   查看指定寄存器的内容
-
-  ​
-
-  ```
-  :5put a
-  ```
-
-  将文本粘贴到第5行的后面
-
-  ​
-
-  ```
-  :5put! a
-  ```
-
-  将文本粘贴到第5行的前面
-
-  ​
-
-  ```
-  "ap
-  "aP
-  ```
-
-  将文本粘贴到光标之后、之前
-
-  ​
-
-  ```
-  ".p
-  ```
-
-  粘贴上次插入的文本
-
-  ```
-  "*p
-  ```
-
-  粘贴系统剪贴板中的内容
 
 - 光标 cursor
 
@@ -95,59 +54,6 @@
   ctrl + b //上翻
   ```
 
-- 键盘映射 map
-
-  ```
-  :map <F5> i{<esc>ea}<esc>   将单词用花括号括起来
-  ```
-
-  ```
-  <ESC> ： escape
-  <CR> :回车
-  <C-ESC>: ctrl + esc
-  <S-F1>: Shift-F1
-  对于mac用户，可用<D>代表command键
-  <M-key> or <A-key>: Alt
-  ```
-
-  ```
-  :h key-notation
-  ```
-
-- 语法高亮 syntax highlight
-
-  ```
-  :highlight
-  ```
-
-  ```
-  :highlight group definition
-
-  其中group 是指语法元素
-
-  Cursor: 光标下的字符
-  Directory: 目录名称
-  ErrorMsg:在最低行显示的错误信息
-  IncSearch:增量查找的匹配结果
-  ModeMsg:在左下角显示的模式名称
-  MoreMsg:显示更多信息时的提示
-  Visual:在可视化模式下被选中的文本
-
-  其中definition是指具体定义
-  :highlight Normal ctermfg=black ctermbg=yellow  //黄底黑字的终端
-  vim 识别三种不同的终端：term：黑白终端 cterm：彩色终端 gui：Gvim窗口
-  term： 可以定义字体显示为：bold,underline,reverse,italic,standout
-  :highlight Keyword term=reverse,bold
-  ```
-
-  ```
-  :help group-name
-  ```
-
-  ```
-  :colorscheme + tab  //可以遍历所有已安装的配色
-  :set background //设置背景颜色
-  ```
 
 - 大小写转换
 
