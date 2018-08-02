@@ -9,6 +9,7 @@
   tmux kill-session -s session-name
   ctrl + b + [  //copy,空格开始
   ctrl + b + ]  //paste,会车结束
+  ctrl + b + [  //可以往上翻
   ```
 
   ​
