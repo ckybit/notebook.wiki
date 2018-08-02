@@ -1,4 +1,4 @@
-###  1:读txt文件
+* 1:读txt文件
 '''
 with open('xx.txt', 'r') as f:
     lines = f.readlines()
