@@ -90,3 +90,13 @@ shutil.copytree( olddir, newdir, True/Flase)
 shutil.rmtree( src )    递归删除一个目录以及目录内的所有内容
 ```
 
+* bgr2gray
+```
+img1= cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+```
+
+* numpy
+```
+img_array = np.array(img)
+img_array = img_array.float32()
+```
