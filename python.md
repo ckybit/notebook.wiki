@@ -99,4 +99,8 @@ img1= cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 ```
 img_array = np.array(img)
 img_array = img_array.float32()
+mean = img_array.mean()
+std = img_array.std()
+fid = open('s.raw', 'wb')
+img_array.tofile(fid)
 ```
