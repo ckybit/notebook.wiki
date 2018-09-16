@@ -104,3 +104,10 @@ std = img_array.std()
 fid = open('s.raw', 'wb')
 img_array.tofile(fid)
 ```
+
+* 画图
+```
+num_list = [1.5,0.6,7.8,6]
+plt.bar(range(len(num_list)), num_list)
+plt.show()
+```
